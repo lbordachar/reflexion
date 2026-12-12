@@ -1,0 +1,134 @@
+:root {
+  --bleu: #1f5fd6;
+  --bleu-fonce: #0b3a8f;
+  --orange: #ff8a1f;
+  --vert: #2fb36d;
+  --texte: #14181f;
+  --gris: #5b6472;
+  --fond: #f3f5f9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  color: var(--texte);
+  background: var(--fond);
+  line-height: 1.55;
+}
+
+a { color: var(--bleu); }
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(135deg, #3b7bff 0%, var(--bleu) 45%, var(--bleu-fonce) 100%);
+  padding: 72px 20px 80px;
+  text-align: center;
+}
+
+.glace {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: min(1100px, 160vw);
+  transform: translate(-50%, -50%);
+  color: #fff;
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.contenu { position: relative; max-width: 720px; margin: 0 auto; }
+
+.icone {
+  border-radius: 26px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 { font-size: clamp(2.6rem, 7vw, 4rem); margin: 18px 0 8px; letter-spacing: -0.02em; }
+
+.accroche { font-size: 1.2rem; margin: 0 auto 36px; max-width: 560px; opacity: 0.95; }
+
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.bouton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 260px;
+  padding: 18px 28px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bouton:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3); }
+
+.bouton .titre { font-size: 1.2rem; font-weight: 700; }
+.bouton .detail { font-size: 0.9rem; opacity: 0.9; }
+
+.bouton.iphone { background: var(--orange); }
+.bouton.android { background: var(--vert); }
+
+.version { margin-top: 22px; font-size: 0.9rem; opacity: 0.85; }
+.version a { color: #fff; }
+
+main { max-width: 980px; margin: 0 auto; padding: 56px 20px; }
+
+h2 { font-size: 1.7rem; margin: 0 0 14px; }
+
+.presentation {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.presentation .texte { flex: 1; font-size: 1.08rem; }
+
+.capture {
+  width: 280px;
+  height: auto;
+  border-radius: 36px;
+  border: 8px solid #14181f;
+  box-shadow: 0 20px 40px rgba(20, 24, 31, 0.25);
+}
+
+.installation {
+  background: #fff;
+  border-radius: 24px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  border-left: 8px solid var(--orange);
+}
+
+#android { border-left-color: var(--vert); }
+
+.installation h3 { font-size: 1.1rem; margin: 22px 0 6px; }
+
+.installation ol { padding-left: 22px; }
+.installation li { margin-bottom: 8px; }
+
+.note { color: var(--gris); font-size: 0.95rem; }
+
+footer {
+  text-align: center;
+  color: var(--gris);
+  font-size: 0.9rem;
+  padding: 24px 20px 48px;
+}
+
+@media (max-width: 760px) {
+  .presentation { flex-direction: column-reverse; gap: 28px; }
+  .capture { width: 240px; }
+  .installation { padding: 22px 20px; }
+  .bouton { min-width: 100%; }
+}

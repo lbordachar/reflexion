@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RefLexion</title>
+<meta name="description" content="L'application des arbitres et juges de lignes de hockey sur glace : ta saison, tes replays analysés, tes statistiques.">
+<link rel="icon" href="images/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <svg class="glace" viewBox="0 0 600 300" aria-hidden="true">
+    <rect x="10" y="10" width="580" height="280" rx="120" fill="none" stroke="currentColor" stroke-width="4"/>
+    <line x1="300" y1="10" x2="300" y2="290" stroke="#e5484d" stroke-width="5"/>
+    <line x1="205" y1="10" x2="205" y2="290" stroke="#3e8bff" stroke-width="6"/>
+    <line x1="395" y1="10" x2="395" y2="290" stroke="#3e8bff" stroke-width="6"/>
+    <circle cx="300" cy="150" r="38" fill="none" stroke="currentColor" stroke-width="4"/>
+    <circle cx="110" cy="85" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
+    <circle cx="110" cy="215" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
+    <circle cx="490" cy="85" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
+    <circle cx="490" cy="215" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
+    <line x1="45" y1="30" x2="45" y2="270" stroke="#e5484d" stroke-width="3"/>
+    <line x1="555" y1="30" x2="555" y2="270" stroke="#e5484d" stroke-width="3"/>
+  </svg>
+  <div class="contenu">
+    <img class="icone" src="images/icone.png" alt="" width="112" height="112">
+    <h1>RefLexion</h1>
+    <p class="accroche">L'appli des arbitres et juges de lignes de hockey sur glace. Ta saison, tes replays revus action par action, tes statistiques.</p>
+    <div class="boutons">
+      <a class="bouton iphone" id="installer-iphone" href="#iphone">
+        <span class="titre">Télécharger pour iPhone</span>
+        <span class="detail">S'installe avec SideStore</span>
+      </a>
+      <a class="bouton android" href="telechargements/RefLexion.apk" download>
+        <span class="titre">Télécharger pour Android</span>
+        <span class="detail">Fichier APK</span>
+      </a>
+    </div>
+    <p class="version">Version 1.0, gratuite. iPhone : iOS 26 minimum. <a href="#iphone">Première installation sur iPhone</a></p>
+  </div>
+</header>
+
+<main>
+  <section class="presentation">
+    <div class="texte">
+      <h2>Ce que fait l'appli</h2>
+      <p>Tu notes tes désignations, la patinoire et le score. Le bilan de saison compte tes matchs joués et ton taux de bonnes décisions.</p>
+      <p>Pendant le replay, un bouton Marquer enregistre le moment exact. En mode large, le téléphone passe en paysage avec pause, retour de 10 secondes et avance de 10 s, 30 s ou 1 minute au centre de l'écran. Chaque marquage met la vidéo en pause et se qualifie en deux touches : bonne, discutable ou mauvaise décision, puis le type d'action.</p>
+      <p>Les statistiques regroupent tes décisions par type d'action, zone de la glace et compétition. La carte montre les patinoires où tu as officié.</p>
+    </div>
+    <img class="capture" src="images/saison.png" alt="Écran Saison de RefLexion avec le bilan de la saison 2026-2027" width="362" height="784">
+  </section>
+
+  <section class="installation" id="iphone">
+    <h2>Installer sur iPhone</h2>
+    <p>L'appli n'est pas sur l'App Store. Elle s'installe avec SideStore, une appli gratuite qui signe RefLexion avec ton identifiant Apple. Apple limite cette signature à 7 jours, mais SideStore la renouvelle tout seul sur le téléphone : tu n'as rien à refaire tant que SideStore reste installé.</p>
+
+    <h3>Tu as déjà SideStore</h3>
+    <p>Ouvre LocalDevVPN et touche Connect, puis touche le bouton orange « Télécharger pour iPhone » en haut de cette page depuis ton iPhone. SideStore s'ouvre et installe RefLexion.</p>
+
+    <h3>Première fois : installer SideStore</h3>
+    <p>Cette étape demande un ordinateur une seule fois, Windows, Mac ou Linux, et un câble. Ensuite tout se fait depuis l'iPhone.</p>
+    <ol>
+      <li>Sur l'iPhone, installe LocalDevVPN depuis l'App Store.</li>
+      <li>Sur l'ordinateur, installe <a href="https://iloader.app">iloader</a>, branche l'iPhone et accepte « Faire confiance à cet ordinateur ».</li>
+      <li>Dans iloader, connecte-toi avec ton identifiant Apple, choisis ton iPhone puis « Install SideStore (Stable) ».</li>
+      <li>Sur l'iPhone, ouvre Réglages, Général, VPN et gestion de l'appareil, touche ton identifiant Apple puis « Faire confiance ».</li>
+      <li>Active le mode développeur si l'iPhone le demande (Réglages, Confidentialité et sécurité, Mode développeur), puis redémarre.</li>
+      <li>Ouvre LocalDevVPN et touche Connect, puis ouvre SideStore et connecte-toi avec le même identifiant Apple.</li>
+      <li>Reviens sur cette page depuis l'iPhone et touche « Télécharger pour iPhone ».</li>
+    </ol>
+    <p class="note">Le guide complet de SideStore est sur <a href="https://docs.sidestore.io/docs/installation/install">docs.sidestore.io</a>. Garde LocalDevVPN connecté quand SideStore installe ou renouvelle une appli. Avec un identifiant Apple gratuit, la montre et les widgets ne sont pas inclus ; le reste de l'appli est identique. Tu peux aussi <a href="telechargements/RefLexion.ipa" download>télécharger le fichier RefLexion.ipa</a> et l'ouvrir dans SideStore.</p>
+  </section>
+
+  <section class="installation" id="android">
+    <h2>Installer sur Android</h2>
+    <ol>
+      <li>Sur le téléphone, télécharge <a href="telechargements/RefLexion.apk" download>RefLexion.apk</a>.</li>
+      <li>Ouvre le fichier depuis les notifications ou l'appli Fichiers.</li>
+      <li>Si Android bloque l'installation, autorise ton navigateur à installer des applications inconnues, puis rouvre le fichier.</li>
+    </ol>
+    <p class="note">Pas de limite de durée sur Android. Pour passer d'un téléphone à l'autre, exporte une sauvegarde depuis les réglages de l'appli et importe-la sur le nouveau.</p>
+  </section>
+</main>
+
+<footer>
+  <p>RefLexion, faite par un officiel de la FFHG pour les officiels. Appli indépendante, sans lien avec la Fédération française de hockey sur glace.</p>
+</footer>
+<script>
+  // Lien direct vers SideStore, construit à partir de l'adresse de la page.
+  (function () {
+    var ipa = new URL('telechargements/RefLexion.ipa', location.href).href;
+    var estIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (estIphone && location.protocol === 'https:') {
+      document.getElementById('installer-iphone').href = 'sidestore://install?url=' + encodeURIComponent(ipa);
+    }
+  })();
+</script>
+</body>
+</html>
