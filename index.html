@@ -54,6 +54,7 @@
 
   <section class="installation" id="iphone">
     <h2>Installer sur iPhone</h2>
+    <p class="alerte" id="sans-sidestore" hidden>SideStore n'est pas encore installé sur ce téléphone. Suis d'abord les étapes « Première fois » ci-dessous, puis touche à nouveau le bouton orange.</p>
     <p>L'appli n'est pas sur l'App Store. Elle s'installe avec SideStore, une appli gratuite qui signe RefLexion avec ton identifiant Apple. Apple limite cette signature à 7 jours, mais SideStore la renouvelle tout seul sur le téléphone : tu n'as rien à refaire tant que SideStore reste installé.</p>
 
     <h3>Tu as déjà SideStore</h3>
@@ -88,13 +89,26 @@
   <p>RefLexion, faite par un officiel de la FFHG pour les officiels. Appli indépendante, sans lien avec la Fédération française de hockey sur glace.</p>
 </footer>
 <script>
-  // Lien direct vers SideStore, construit à partir de l'adresse de la page.
+  // Lien direct vers SideStore. Si SideStore n'est pas installé, la page reste affichée :
+  // on descend alors vers le guide de première installation.
   (function () {
+    var bouton = document.getElementById('installer-iphone');
     var ipa = new URL('telechargements/RefLexion.ipa', location.href).href;
     var estIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (estIphone && location.protocol === 'https:') {
-      document.getElementById('installer-iphone').href = 'sidestore://install?url=' + encodeURIComponent(ipa);
-    }
+    if (!estIphone || location.protocol !== 'https:') return;
+    bouton.addEventListener('click', function (e) {
+      e.preventDefault();
+      var quitte = false;
+      var surQuitte = function () { if (document.hidden) quitte = true; };
+      document.addEventListener('visibilitychange', surQuitte);
+      window.location.href = 'sidestore://install?url=' + encodeURIComponent(ipa);
+      setTimeout(function () {
+        document.removeEventListener('visibilitychange', surQuitte);
+        if (quitte) return;
+        document.getElementById('sans-sidestore').hidden = false;
+        document.getElementById('iphone').scrollIntoView({ behavior: 'smooth' });
+      }, 2000);
+    });
   })();
 </script>
 </body>
