@@ -63,8 +63,11 @@ export function EcranReglages() {
     <//>
     <${Section} titre="Horaires" pied="Sert au départ conseillé. Les rappels (veille, analyse) sont envoyés par l'app iPhone ou Android ; le web ne peut pas envoyer de notification programmée.">
       <${Compteur} libelle=${`Rappel la veille à ${r.heureRappelVeille} h`} valeur=${r.heureRappelVeille} min=${6} max=${23} surChange=${(v) => majR({ heureRappelVeille: v })} />
-      <${Compteur} libelle=${`Arrivée ${r.margeAvantCoupEnvoiMinutes} min avant le coup d'envoi`} valeur=${r.margeAvantCoupEnvoiMinutes} min=${15} max=${180} pas=${15} surChange=${(v) => majR({ margeAvantCoupEnvoiMinutes: v })} />
+      <${Compteur} libelle=${`Arrivée ${r.margeAvantCoupEnvoiMinutes >= 60 ? Math.floor(r.margeAvantCoupEnvoiMinutes / 60) + ' h' + (r.margeAvantCoupEnvoiMinutes % 60 ? ' ' + String(r.margeAvantCoupEnvoiMinutes % 60).padStart(2, '0') : '') : r.margeAvantCoupEnvoiMinutes + ' min'} avant le coup d'envoi`} valeur=${r.margeAvantCoupEnvoiMinutes} min=${15} max=${180} pas=${15} surChange=${(v) => majR({ margeAvantCoupEnvoiMinutes: v })} />
       <${Compteur} libelle=${`Rappel d'analyse ${r.delaiRappelAnalyseHeures} h après le match`} valeur=${r.delaiRappelAnalyseHeures} min=${0} max=${48} surChange=${(v) => majR({ delaiRappelAnalyseHeures: v })} />
+    <//>
+    <${Section} titre="À propos" pied="Liste des patinoires : Recensement des équipements sportifs (ministère des Sports), Licence Ouverte 2.0, données retravaillées. Cartes : © les contributeurs d'OpenStreetMap.">
+      <${LigneBouton} texte="Confidentialité, mentions légales et sources" surClic=${() => window.open('../confidentialite.html', '_blank', 'noopener')} />
     <//>
     <${Section} titre="Mes données" pied="L'export contient tous tes matchs, annotations et rapports. Les fichiers vidéo restent sur l'appareil.">
       <${LigneBouton} texte="Exporter en JSON" surClic=${exporter} />

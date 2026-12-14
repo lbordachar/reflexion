@@ -107,7 +107,7 @@ export function EcranCarte() {
     <div style="position:fixed;z-index:10;left:16px;right:16px;bottom:calc(var(--bas) + 86px)">
       <${Segments} options=${FILTRES} valeur=${vue.filtre} surChange=${(v) => maj({ filtre: v })} style="background:var(--verre);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 2px 12px rgba(0,0,0,.12)" />
     </div>
-    <div class="carte-attribution" style="bottom:calc(var(--bas) + 126px)">© OpenStreetMap</div>
+    <div class="carte-attribution" style="bottom:calc(var(--bas) + 126px)">© contributeurs OpenStreetMap</div>
   </div>`;
 }
 

@@ -4,7 +4,7 @@ import { html, Barre, Section, Ligne, LigneChamp, LigneBouton, useState, D } fro
 import { confirmer, nav } from '../etat.js';
 import {
   compte, connecter, inscrire, motDePasseOublie, connecterAvecGoogle, continuerEnLocal, VERSION_TEST,
-  effacerMessages, definirNouveauMotDePasse, fermerRecuperation, resoudre, synchroniser, terminer,
+  effacerMessages, definirNouveauMotDePasse, fermerRecuperation, resoudre, synchroniser, terminer, supprimerCompte,
 } from '../compte.js';
 
 const Messages = () => html`
@@ -37,6 +37,7 @@ export function AccueilCompte() {
         <//>
         ${differents && html`<div class="message erreur">Les mots de passe ne correspondent pas.</div>`}
         <button class="bouton-plein" type="submit" disabled=${!valide}>${compte.occupe ? 'Création…' : 'Créer mon compte'}</button>
+        <p class="pied-section" style="margin:0 32px 16px">En créant un compte, tu acceptes que tes données soient sauvegardées en ligne comme le décrit la <a href="../confidentialite.html" target="_blank" rel="noopener">politique de confidentialité</a>.</p>
       </form>
     </div>`;
   }
@@ -55,7 +56,7 @@ export function AccueilCompte() {
     </form>
     <button class="lien" onClick=${() => motDePasseOublie(email)} disabled=${occupe}>Mot de passe oublié</button>
     <div class="ou">ou</div>
-    <button class="bouton-google" onClick=${connecterAvecGoogle} disabled=${occupe}>Continuer avec Google</button>
+    <button class="bouton-google" onClick=${connecterAvecGoogle} disabled=${occupe}><${LogoGoogle} />Continuer avec Google</button>
     <button class="bouton-secondaire" onClick=${() => { effacerMessages(); setVue('inscription'); }}>Créer un compte</button>
     ${VERSION_TEST && html`<button class="lien" onClick=${continuerEnLocal}>Continuer en local</button>`}
   </div>`;
@@ -121,6 +122,14 @@ export function EcranCompte() {
       <${LigneBouton} texte="Changer de compte" surClic=${() => quitter('Changer de compte')} />
       <${LigneBouton} texte="Se déconnecter" destructif surClic=${() => quitter('Se déconnecter')} />
     <//>
+    ${!u.estLocal && html`<${Section} pied=${html`<a href="../confidentialite.html" target="_blank" rel="noopener">Politique de confidentialité</a>`}>
+      <${LigneBouton} texte="Supprimer mon compte" destructif surClic=${() => confirmer({
+        titre: 'Supprimer ton compte ?',
+        message: "Ton compte, ta sauvegarde en ligne et les données de ce compte dans ce navigateur seront effacés. C'est irréversible.",
+        bouton: 'Supprimer définitivement', surConfirmer: () => supprimerCompte(),
+      })} />
+      ${compte.erreur && html`<${Ligne} libelle=${html`<span class="rouge petit">${compte.erreur}</span>`} />`}
+    <//>`}
   </div>`;
 }
 
