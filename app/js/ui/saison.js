@@ -98,7 +98,7 @@ export function EcranSaison() {
     <${Recherche} valeur=${recherche} surChange=${setRecherche} placeholder="Équipe ou patinoire" />
     ${recherche === '' && filtres.length > 0 && html`<div class="carte-bilan">
       <${IllustrationGlace} couleur=${HEX.bleu} style="opacity:.35" />
-      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(88,86,214,.85),rgba(88,86,214,.2))"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(52,120,246,.8),rgba(8,72,180,.65))"></div>
       <div style="position:relative">
         <div class="surtitre">TA SAISON</div>
         <div class="chiffres">

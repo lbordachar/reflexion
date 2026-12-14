@@ -452,20 +452,33 @@ function PanneauQualification({ a, m }) {
 // ---------- Mode large ----------
 
 function ModeLarge({ m }) {
+  // Même disposition que l'iPhone et Android : commandes au centre, gros bouton Marquer à droite,
+  // un toucher sur la vidéo affiche ou masque les commandes (masquées après 4 s de lecture).
   const a = annotationDe(depot.base, m.enQualification);
+  const [visibles, setVisibles] = useState(true);
+  const minuteur = useRef(null);
+  const programmer = () => {
+    clearTimeout(minuteur.current);
+    minuteur.current = setTimeout(() => { if (!m.enPause) setVisibles(false); }, 4000);
+  };
+  useEffect(() => { programmer(); return () => clearTimeout(minuteur.current); }, []);
+  const action = (f) => () => { f(); programmer(); };
   const quitter = () => { m.modeLarge = false; try { screen.orientation?.unlock?.(); } catch {} notifier(); };
-  const rond = (texte, action) => html`<button class="bouton-sombre" onClick=${action}>${texte}</button>`;
-  return html`<div style="position:fixed;inset:0;z-index:81;pointer-events:none">
-    ${m.source === 'WEB' && html`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:64px;font-weight:200;font-variant-numeric:tabular-nums;background:#000;pointer-events:none">${Timecode.court(m.temps)}</div>`}
-    <div class="haut-large" style="position:absolute;top:calc(var(--haut) + 8px);left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;pointer-events:auto">
-      <span class="bouton-sombre" style="font-variant-numeric:tabular-nums">${Timecode.precis(m.temps)}</span>
-      <button class="bouton-sombre" aria-label="Quitter le mode large" onClick=${quitter}>Quitter</button>
-    </div>
-    ${a ? html`<${MarquageRapide} a=${a} m=${m} />` : html`<div style="position:absolute;left:0;right:0;bottom:calc(var(--bas) + 10px);display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;pointer-events:auto;padding:0 8px">
-      ${rond('−10', () => m.sauter(-10))}
-      <button class="bouton-sombre" style="width:56px;height:56px;font-size:22px;padding:0" aria-label=${m.enPause ? 'Lecture' : 'Pause'} onClick=${() => m.basculer()}>${m.enPause ? '▶' : '❚❚'}</button>
-      ${rond('+10', () => m.sauter(10))}${rond('+30', () => m.sauter(30))}${rond('+1 min', () => m.sauter(60))}
-      <button class="bouton-sombre orange" style="padding:12px 22px;font-size:17px" onClick=${() => { m.pause(); m.marquer(); }}>Marquer</button>
+  const rond = (texte, f, label) => html`<button class="rond-large" aria-label=${label} onClick=${action(f)}>${texte}</button>`;
+  return html`<div class="calque-large">
+    ${m.source === 'WEB' && html`<div class="chrono-large">${Timecode.court(m.temps)}</div>`}
+    <div class="toucher-large" onClick=${() => { const v = !visibles; setVisibles(v); if (v) programmer(); }}></div>
+    ${a ? html`<${MarquageRapide} a=${a} m=${m} />` : visibles && html`<div class="commandes-large">
+      <span class="bouton-sombre timecode-large">${Timecode.precis(m.temps)}</span>
+      <button class="bouton-sombre quitter-large" aria-label="Quitter le mode large" onClick=${quitter}>Quitter</button>
+      <div class="centre-large">
+        ${rond('−10', () => m.sauter(-10), 'Reculer de 10 secondes')}
+        <button class="rond-large lecture" aria-label=${m.enPause ? 'Lecture' : 'Pause'} onClick=${action(() => m.basculer())}>${m.enPause ? '▶' : '❚❚'}</button>
+        ${rond('+10', () => m.sauter(10), 'Avancer de 10 secondes')}
+        ${rond('+30', () => m.sauter(30), 'Avancer de 30 secondes')}
+        ${rond('+1 min', () => m.sauter(60), 'Avancer d\'une minute')}
+      </div>
+      <button class="marquer-large" disabled=${!m.peutMarquer} onClick=${() => { clearTimeout(minuteur.current); m.pause(); m.marquer(); }}>Marquer</button>
     </div>`}
   </div>`;
 }

@@ -55,7 +55,7 @@ export function AccueilCompte() {
     </form>
     <button class="lien" onClick=${() => motDePasseOublie(email)} disabled=${occupe}>Mot de passe oublié</button>
     <div class="ou">ou</div>
-    <button class="bouton-google" onClick=${connecterAvecGoogle} disabled=${occupe}><${LogoGoogle} />Continuer avec Google</button>
+    <button class="bouton-google" onClick=${connecterAvecGoogle} disabled=${occupe}>Continuer avec Google</button>
     <button class="bouton-secondaire" onClick=${() => { effacerMessages(); setVue('inscription'); }}>Créer un compte</button>
     ${VERSION_TEST && html`<button class="lien" onClick=${continuerEnLocal}>Continuer en local</button>`}
   </div>`;
