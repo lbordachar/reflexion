@@ -245,6 +245,8 @@ main h2 { font-size: clamp(32px, 4.6vw, 52px); font-weight: 800; max-width: 760p
 footer { background: var(--nuit); color: rgba(255,255,255,.65); text-align: center; padding: 50px 20px 60px; font-size: 14px; }
 footer img { margin: 0 auto 16px; border-radius: 11px; }
 footer p { margin: 0; }
+footer .liens-pied { margin-top: 14px; }
+footer .liens-pied a { color: rgba(255,255,255,.85); }
 
 /* Apparition au défilement */
 .apparait { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
