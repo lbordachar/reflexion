@@ -1,0 +1,1298 @@
+[
+  {
+    "nom": "Patinoire de Aiguilles",
+    "ville": "Aiguilles",
+    "adresse": "05470 Aiguilles",
+    "latitude": 44.77832,
+    "longitude": 6.86461,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Halle olympique d'Albertville",
+    "ville": "Albertville",
+    "adresse": "15 avenue de winnenden, 73200 Albertville",
+    "latitude": 45.66389,
+    "longitude": 6.37444,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Alençon",
+    "ville": "Alençon",
+    "adresse": "Parc des Expositions, 61000 Alençon",
+    "latitude": 48.42991,
+    "longitude": 0.0678,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire du Coliseum",
+    "ville": "Amiens",
+    "adresse": "Rue Caumartin, 80000 Amiens",
+    "latitude": 49.89371,
+    "longitude": 2.28889,
+    "clubResident": "Gothiques d'Amiens",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire d'Amnéville",
+    "ville": "Amnéville",
+    "adresse": "Bois de Coulange, 57360 Amnéville",
+    "latitude": 49.24412,
+    "longitude": 6.1343,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Angers IceParc",
+    "ville": "Angers",
+    "adresse": "5 Avenue de la Constitution, 49000 Angers",
+    "latitude": 47.47996,
+    "longitude": -0.54873,
+    "clubResident": "Ducs d'Angers",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire de la Barre",
+    "ville": "Anglet",
+    "adresse": "299 Avenue de l'Adour, 64600 Anglet",
+    "latitude": 43.5267,
+    "longitude": -1.52212,
+    "clubResident": "Hormadi Anglet",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire Jean-Régis",
+    "ville": "Annecy",
+    "adresse": "90 Chemin des Fins, 74000 Annecy",
+    "latitude": 45.92093,
+    "longitude": 6.12152,
+    "clubResident": "Chevaliers du lac d'Annecy",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Arâches-la-Frasse",
+    "ville": "Arâches-la-Frasse",
+    "adresse": "51 Chemin du club, 74300 Arâches-la-Frasse",
+    "latitude": 46.02709,
+    "longitude": 6.63737,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire d'Argenteuil",
+    "ville": "Argenteuil",
+    "adresse": "Rue Valere Collas, 95100 Argenteuil",
+    "latitude": 48.94981,
+    "longitude": 2.23267,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire des Courtilles",
+    "ville": "Asnières-sur-Seine",
+    "adresse": "1 Boulevard Pierre de Coubertin, 92600 Asnières-sur-Seine",
+    "latitude": 48.92763,
+    "longitude": 2.28376,
+    "clubResident": "Castors d'Asnières",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Palais de la Glace",
+    "ville": "Avignon",
+    "adresse": "2483 Chemin de L'Amandier, 84000 Avignon",
+    "latitude": 43.93001,
+    "longitude": 4.84773,
+    "clubResident": "Castors d'Avignon",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire de Bavilliers",
+    "ville": "Bavilliers",
+    "adresse": "Parc des Loisirs, 90800 Bavilliers",
+    "latitude": 47.63284,
+    "longitude": 6.83175,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Marcel DASSAULT",
+    "ville": "Beauvais",
+    "adresse": "Rue Antonio de Hojas, 60000 Beauvais",
+    "latitude": 49.45278,
+    "longitude": 2.09298,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire La Fayette",
+    "ville": "Besançon",
+    "adresse": "5 rue louis garnier, 25000 Besançon",
+    "latitude": 47.21462,
+    "longitude": 5.96895,
+    "clubResident": "Aigles de Besançon",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire Jacques-Raynaud",
+    "ville": "Blagnac",
+    "adresse": "2 Rue des Cyclamens, 31700 Blagnac",
+    "latitude": 43.64084,
+    "longitude": 1.38255,
+    "clubResident": "Bélougas de Toulouse-Blagnac",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Bonneval-sur-Arc",
+    "ville": "Bonneval-sur-Arc",
+    "adresse": "73480 Bonneval-sur-Arc",
+    "latitude": 45.37361,
+    "longitude": 7.0525,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Mériadeck",
+    "ville": "Bordeaux",
+    "adresse": "95 Cours Maréchal Juin, 33000 Bordeaux",
+    "latitude": 44.83479,
+    "longitude": -0.58798,
+    "clubResident": "Boxers de Bordeaux",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Piscine-patinoire arc 1800",
+    "ville": "Bourg-Saint-Maurice",
+    "adresse": "Route d'Arc 1800, 73700 Bourg-Saint-Maurice",
+    "latitude": 45.57472,
+    "longitude": 6.77972,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Sarah-Abitbol",
+    "ville": "Bourges",
+    "adresse": "Rue du Pré Doulet, 18000 Bourges",
+    "latitude": 47.08474,
+    "longitude": 2.38169,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Rïnkla Stadium",
+    "ville": "Brest",
+    "adresse": "Avenue de Tarente, 29200 Brest",
+    "latitude": 48.40492,
+    "longitude": -4.50856,
+    "clubResident": "Albatros de Brest",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire René-Froger",
+    "ville": "Briançon",
+    "adresse": "37 Rue Georges Bermond Gonnet, 05100 Briançon",
+    "latitude": 44.88967,
+    "longitude": 6.62935,
+    "clubResident": "Diables rouges de Briançon",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire municipale de Brive",
+    "ville": "Brive-la-Gaillarde",
+    "adresse": "4 Avenue Leo Lagrange, 19100 Brive-la-Gaillarde",
+    "latitude": 45.1591,
+    "longitude": 1.54361,
+    "clubResident": "Grands Ducs de Brive",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire de Caen la mer",
+    "ville": "Caen",
+    "adresse": "8 Rue Jean de la Varende, 14000 Caen",
+    "latitude": 49.17746,
+    "longitude": -0.36917,
+    "clubResident": "Drakkars de Caen",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Icéo",
+    "ville": "Calais",
+    "adresse": "1400 Rue Roger Martin du Gard, 62100 Calais",
+    "latitude": 50.95616,
+    "longitude": 1.89623,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Complexe Sportif l'Archipel - PISCINE PATINOIRE",
+    "ville": "Castres",
+    "adresse": "9 allée de l'Archipel, 81100 Castres",
+    "latitude": 43.62138,
+    "longitude": 2.25838,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Cauterets",
+    "ville": "Cauterets",
+    "adresse": "Avenue de la Gare, 65110 Cauterets",
+    "latitude": 42.8919,
+    "longitude": -0.11413,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Aren'Ice",
+    "ville": "Cergy",
+    "adresse": "33 Avenue de la Plaine des Sports, 95000 Cergy",
+    "latitude": 49.05164,
+    "longitude": 2.05575,
+    "clubResident": "Jokers de Cergy-Pontoise",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire Cités Glace",
+    "ville": "Châlons-en-Champagne",
+    "adresse": "2 Rue Augustin Fresnel, 51000 Châlons-en-Champagne",
+    "latitude": 48.93898,
+    "longitude": 4.4015,
+    "clubResident": "Gaulois de Châlons-en-Champagne",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Buisson Rond",
+    "ville": "Chambéry",
+    "adresse": "Allée du Colombier, 73000 Chambéry",
+    "latitude": 45.56453,
+    "longitude": 5.93632,
+    "clubResident": "Éléphants de Chambéry",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire Richard-Bozon",
+    "ville": "Chamonix-Mont-Blanc",
+    "adresse": "214 Avenue de la Plage, 74400 Chamonix-Mont-Blanc",
+    "latitude": 45.92687,
+    "longitude": 6.87284,
+    "clubResident": "Pionniers de Chamonix Mont-Blanc",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire municipale de Champigny-sur-Marne",
+    "ville": "Champigny-sur-Marne",
+    "adresse": "52 Rue Jules Guesde, 94500 Champigny-sur-Marne",
+    "latitude": 48.81889,
+    "longitude": 2.50966,
+    "clubResident": "Élans de Champigny",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire & Tennis",
+    "ville": "Chamrousse",
+    "adresse": "Le Recoin, 38410 Chamrousse",
+    "latitude": 45.12441,
+    "longitude": 5.87785,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Elena Isaatchenko",
+    "ville": "Charleville-Mézières",
+    "adresse": "Promenade de la Warenne, 08000 Charleville-Mézières",
+    "latitude": 49.76124,
+    "longitude": 4.68716,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Charquemont",
+    "ville": "Charquemont",
+    "adresse": "La Combe Saint-Pierre, 25140 Charquemont",
+    "latitude": 47.20079,
+    "longitude": 6.84073,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Chartres",
+    "ville": "Chartres",
+    "adresse": "Rue du Medecin General Beyne, 28000 Chartres",
+    "latitude": 48.4552,
+    "longitude": 1.50994,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Châtellerault",
+    "ville": "Châtellerault",
+    "adresse": "Rue Clement Krebs, 86100 Châtellerault",
+    "latitude": 46.81281,
+    "longitude": 0.53574,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Glissé'O",
+    "ville": "Cholet",
+    "adresse": "5 Avenue Anatole Manceau, 49300 Cholet",
+    "latitude": 47.05333,
+    "longitude": -0.87814,
+    "clubResident": "Dogs de Cholet",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Piscine Patinoire des Feugrais",
+    "ville": "Cléon",
+    "adresse": "Rue du Petit Clos, 76410 Cléon",
+    "latitude": 49.30704,
+    "longitude": 1.03829,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Papadakis & Cizeron",
+    "ville": "Clermont-Ferrand",
+    "adresse": "155 boulevard Gustave Flaubert, 63000 Clermont-Ferrand",
+    "latitude": 45.76257,
+    "longitude": 3.12715,
+    "clubResident": "Sangliers Arvernes de Clermont",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Colmar",
+    "ville": "Colmar",
+    "adresse": "15 Rue Robert Schuman, 68000 Colmar",
+    "latitude": 48.08108,
+    "longitude": 7.33193,
+    "clubResident": "Titans de Colmar",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire de Mercières",
+    "ville": "Compiègne",
+    "adresse": "2 Rue Jacques Daguerre, 60200 Compiègne",
+    "latitude": 49.38909,
+    "longitude": 2.78301,
+    "clubResident": "Lions de Compiègne",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire Thierry-Monier",
+    "ville": "Courbevoie",
+    "adresse": "Place Charles De Gaulle, 92400 Courbevoie",
+    "latitude": 48.89467,
+    "longitude": 2.25269,
+    "clubResident": "Coqs de Courbevoie",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Courchevel",
+    "ville": "Courchevel",
+    "adresse": "20 Place du Forum, 73120 Courchevel",
+    "latitude": 45.41528,
+    "longitude": 6.63278,
+    "clubResident": "HCMP Courchevel Méribel Pralognan",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire La Cartonnerie",
+    "ville": "Dammarie-les-Lys",
+    "adresse": "824 Avenue du Lys - la Cartonnerie, 77190 Dammarie-les-Lys",
+    "latitude": 48.51766,
+    "longitude": 2.62399,
+    "clubResident": "Caribous de Seine-et-Marne",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire municipale de Dijon",
+    "ville": "Dijon",
+    "adresse": "3 Boulevard Trimolet, 21000 Dijon",
+    "latitude": 47.32387,
+    "longitude": 5.06437,
+    "clubResident": "Ducs de Dijon",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire Michel-Raffoux",
+    "ville": "Dunkerque",
+    "adresse": "Route du Quai Freycinet 3, 59140 Dunkerque",
+    "latitude": 51.03698,
+    "longitude": 2.36519,
+    "clubResident": "Corsaires de Dunkerque",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire de Poissompré",
+    "ville": "Épinal",
+    "adresse": "2 faubourg de poissompré, 88000 Épinal",
+    "latitude": 48.17995,
+    "longitude": 6.46361,
+    "clubResident": "Wildcats d'Épinal",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire François-Le Comte",
+    "ville": "Évry-Courcouronnes",
+    "adresse": "Allée de l'Agora, 91000 Évry-Courcouronnes",
+    "latitude": 48.62975,
+    "longitude": 2.42971,
+    "clubResident": "Jets d'Évry Viry",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire Philippe-Candeloro",
+    "ville": "Font-Romeu-Odeillo-Via",
+    "adresse": "Avenue Pierre de Coubertin, 66120 Font-Romeu-Odeillo-Via",
+    "latitude": 42.5144,
+    "longitude": 2.04305,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire - Complexe Sportif Salvador Allende",
+    "ville": "Fontenay-sous-Bois",
+    "adresse": "8 Avenue Charles Garcia, 94120 Fontenay-sous-Bois",
+    "latitude": 48.85452,
+    "longitude": 2.48255,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Franconville",
+    "ville": "Franconville",
+    "adresse": "25 Avenue des Marais, 95130 Franconville",
+    "latitude": 48.99106,
+    "longitude": 2.22237,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Stade de glace Alp'Arena",
+    "ville": "Gap",
+    "adresse": "Boulevard Pierre et Marie Curie, 05000 Gap",
+    "latitude": 44.56036,
+    "longitude": 6.08566,
+    "clubResident": "Rapaces de Gap",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire intercommunale de Garges-lès-Gonesse",
+    "ville": "Garges-lès-Gonesse",
+    "adresse": "4 Allee Jules Ferry, 95140 Garges-lès-Gonesse",
+    "latitude": 48.97454,
+    "longitude": 2.39229,
+    "clubResident": "Grizzlys de Garges",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire de Gèdre",
+    "ville": "Gavarnie-Gèdre",
+    "adresse": "Route de Gèdre, 65120 Gavarnie-Gèdre",
+    "latitude": 42.78918,
+    "longitude": 0.01813,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Polesud",
+    "ville": "Grenoble",
+    "adresse": "1 Avenue d'Innsbruck, 38100 Grenoble",
+    "latitude": 45.15764,
+    "longitude": 5.73448,
+    "clubResident": "Brûleurs de loups de Grenoble",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Piscine - Patinoire",
+    "ville": "Huez",
+    "adresse": "Avenue des Jeux, 38750 Huez",
+    "latitude": 45.0916,
+    "longitude": 6.06736,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Isola",
+    "ville": "Isola",
+    "adresse": "Isola 2000, 06420 Isola",
+    "latitude": 44.18472,
+    "longitude": 7.16111,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "PATINOIRE et AIRE DE JEUX EXTERIEURS",
+    "ville": "Issoudun",
+    "adresse": "Avenue du Père Noir, 36100 Issoudun",
+    "latitude": 46.94282,
+    "longitude": 2.00591,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de La Bresse",
+    "ville": "La Bresse",
+    "adresse": "2A Rue des Proyes, 88250 La Bresse",
+    "latitude": 48.0011,
+    "longitude": 6.87205,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de La Clusaz",
+    "ville": "La Clusaz",
+    "adresse": "Chef lieu, 74220 La Clusaz",
+    "latitude": 45.90361,
+    "longitude": 6.42222,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de La Garde",
+    "ville": "La Garde",
+    "adresse": "382 Avenue Abel Gance la Garde, 83130 La Garde",
+    "latitude": 43.12172,
+    "longitude": 6.00039,
+    "clubResident": "Boucaniers de Toulon",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire des coches",
+    "ville": "La Plagne Tarentaise",
+    "adresse": "Route du Replat, 73210 La Plagne Tarentaise",
+    "latitude": 45.55306,
+    "longitude": 6.7325,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Arago",
+    "ville": "La Roche-sur-Yon",
+    "adresse": "27 Rue du Docteur René Cullerre, 85000 La Roche-sur-Yon",
+    "latitude": 46.67068,
+    "longitude": -1.44709,
+    "clubResident": "Aigles de La Roche-sur-Yon",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Pre Long",
+    "ville": "La Salle-les-Alpes",
+    "adresse": "Route de Pre Long la Salle les Alpes, 05240 La Salle-les-Alpes",
+    "latitude": 44.94756,
+    "longitude": 6.55602,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de loisirs du Scorff",
+    "ville": "Lanester",
+    "adresse": "262 Rue Jean-Marie Tjibaou, 56600 Lanester",
+    "latitude": 47.7773,
+    "longitude": -3.35428,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Langueux",
+    "ville": "Langueux",
+    "adresse": "24 Rue du Pont Léon, 22360 Langueux",
+    "latitude": 48.49373,
+    "longitude": -2.72924,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Le dôme - Centre aquatique & patinoire",
+    "ville": "Laon",
+    "adresse": "74 Avenue Charles de Gaulle, 02000 Laon",
+    "latitude": 49.56711,
+    "longitude": 3.65216,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire du Lioran",
+    "ville": "Laveissière",
+    "adresse": "Impasse du Bois de Veyrieres, 15300 Laveissière",
+    "latitude": 45.08157,
+    "longitude": 2.74702,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Le Grand-Bornand",
+    "ville": "Le Grand-Bornand",
+    "adresse": "186 route de la patinoire, 74450 Le Grand-Bornand",
+    "latitude": 45.94028,
+    "longitude": 6.43056,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire du Havre",
+    "ville": "Le Havre",
+    "adresse": "106 Rue Louis Blanc, 76600 Le Havre",
+    "latitude": 49.50725,
+    "longitude": 0.13321,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "City Glace Patinoire",
+    "ville": "Le Mans",
+    "adresse": "1 Avenue Fred Auguste Bartholdi, 72000 Le Mans",
+    "latitude": 48.01637,
+    "longitude": 0.15173,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Méribel",
+    "ville": "Les Allues",
+    "adresse": "512 Rue albert gacon, 73550 Les Allues",
+    "latitude": 45.39364,
+    "longitude": 6.56613,
+    "clubResident": "HCMP Courchevel Méribel Pralognan",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire Naturelle",
+    "ville": "Les Contamines-Montjoie",
+    "adresse": "Au Loyer, 74170 Les Contamines-Montjoie",
+    "latitude": 45.81857,
+    "longitude": 6.72794,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Les Deux Alpes",
+    "ville": "Les Deux Alpes",
+    "adresse": "5 Place des 2 Alpes, 38860 Les Deux Alpes",
+    "latitude": 45.01073,
+    "longitude": 6.12579,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Les Gets",
+    "ville": "Les Gets",
+    "adresse": "Place de la Maison des Gets, 74260 Les Gets",
+    "latitude": 46.15638,
+    "longitude": 6.66668,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "PATINOIRE Extérieur Artificielle",
+    "ville": "Les Houches",
+    "adresse": "50 Avenue des Alpages, 74310 Les Houches",
+    "latitude": 45.89183,
+    "longitude": 6.80004,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Les Orres",
+    "ville": "Les Orres",
+    "adresse": "Centre Station, 05200 Les Orres",
+    "latitude": 44.49176,
+    "longitude": 6.55649,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Limoges",
+    "ville": "Limoges",
+    "adresse": "Boulevard des Petits Carmes, 87000 Limoges",
+    "latitude": 45.83095,
+    "longitude": 1.27098,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire messine",
+    "ville": "Longeville-lès-Metz",
+    "adresse": "4b Boulevard Saint-Symphorien, 57050 Longeville-lès-Metz",
+    "latitude": 49.11274,
+    "longitude": 6.16215,
+    "clubResident": "Graoullys de Metz",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire Glaceo",
+    "ville": "Louviers",
+    "adresse": "13 Rue du Canal, 27400 Louviers",
+    "latitude": 49.21523,
+    "longitude": 1.17869,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Baraban",
+    "ville": "Lyon",
+    "adresse": "52 rue Baraban, 69003 Lyon",
+    "latitude": 45.76168,
+    "longitude": 4.86824,
+    "clubResident": "HOGLY",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire Charlemagne",
+    "ville": "Lyon",
+    "adresse": "100 cours Charlemagne, 69002 Lyon",
+    "latitude": 45.74254,
+    "longitude": 4.81976,
+    "clubResident": "Lions de Lyon",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire de Mantes-la-jolie",
+    "ville": "Mantes-la-Jolie",
+    "adresse": "Boulevard Georges Clemenceau, 78200 Mantes-la-Jolie",
+    "latitude": 48.99775,
+    "longitude": 1.68894,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Valigloo",
+    "ville": "Marly",
+    "adresse": "Rue de Sologne, 59770 Marly",
+    "latitude": 50.33854,
+    "longitude": 3.51765,
+    "clubResident": "Diables rouges de Valenciennes",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Palais omnisports Marseille Grand Est",
+    "ville": "Marseille",
+    "adresse": "12 Boulevard fernand bonnefoy, 13010 Marseille",
+    "latitude": 43.28209,
+    "longitude": 5.4019,
+    "clubResident": "Spartiates de Marseille",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Palais des sports de Megève",
+    "ville": "Megève",
+    "adresse": "247 Route du Palais des Sports, 74120 Megève",
+    "latitude": 45.86103,
+    "longitude": 6.61817,
+    "clubResident": "Yétis du Mont-Blanc",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire de Meudon",
+    "ville": "Meudon",
+    "adresse": "16 Place Simone Veil, 92360 Meudon",
+    "latitude": 48.78283,
+    "longitude": 2.22653,
+    "clubResident": "Comètes de Meudon",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire Cyber glace",
+    "ville": "Monéteau",
+    "adresse": "4 Rue de Londres, 89470 Monéteau",
+    "latitude": 47.84766,
+    "longitude": 3.55139,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire du Mont-Dore",
+    "ville": "Mont-Dore",
+    "adresse": "3 Allée Georges Lagaye, 63240 Mont-Dore",
+    "latitude": 45.57312,
+    "longitude": 2.80826,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Montclar",
+    "ville": "Montclar",
+    "adresse": "Saint Jean de Montclar, 04140 Montclar",
+    "latitude": 44.41142,
+    "longitude": 6.35122,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Végapolis",
+    "ville": "Montpellier",
+    "adresse": "Place de France, 34000 Montpellier",
+    "latitude": 43.60335,
+    "longitude": 3.91547,
+    "clubResident": "Vipers de Montpellier",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire couverte",
+    "ville": "Montvalezan",
+    "adresse": "Place des Eucherts L'Averne, 73700 Montvalezan",
+    "latitude": 45.62592,
+    "longitude": 6.86367,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Palais des sports de Morzine",
+    "ville": "Morzine",
+    "adresse": "Route du palais des sports, 74110 Morzine",
+    "latitude": 46.18417,
+    "longitude": 6.70528,
+    "clubResident": "Pingouins de Morzine-Avoriaz",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire de l'Illberg",
+    "ville": "Mulhouse",
+    "adresse": "47 Boulevard Charles Stoessel, 68200 Mulhouse",
+    "latitude": 47.73586,
+    "longitude": 7.32043,
+    "clubResident": "Scorpions de Mulhouse",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire du Petit Port",
+    "ville": "Nantes",
+    "adresse": "20 Boulevard du Petit Port, 44300 Nantes",
+    "latitude": 47.24224,
+    "longitude": -1.55633,
+    "clubResident": "Corsaires de Nantes",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire de Narbonne",
+    "ville": "Narbonne",
+    "adresse": "11 Route de Perpignan, 11100 Narbonne",
+    "latitude": 43.17424,
+    "longitude": 2.99431,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire municipale de Neuilly-sur-Marne",
+    "ville": "Neuilly-sur-Marne",
+    "adresse": "Avenue Léon Blum, 93330 Neuilly-sur-Marne",
+    "latitude": 48.86716,
+    "longitude": 2.53154,
+    "clubResident": "Bisons de Neuilly-sur-Marne",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Palais des sports Jean-Bouin",
+    "ville": "Nice",
+    "adresse": "2 Rue Jean Allègre, 06000 Nice",
+    "latitude": 43.70775,
+    "longitude": 7.28149,
+    "clubResident": "Aigles de Nice",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire de Nîmes",
+    "ville": "Nîmes",
+    "adresse": "156 avenue Georges Dayan, 30900 Nîmes",
+    "latitude": 43.82287,
+    "longitude": 4.34535,
+    "clubResident": "Krokos de Nîmes",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire municipale",
+    "ville": "Niort",
+    "adresse": "103 avenue de la Venise Verte, 79000 Niort",
+    "latitude": 46.31862,
+    "longitude": -0.4886,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Orcières",
+    "ville": "Orcières",
+    "adresse": "103 Rue de la Grande Ourse, 05170 Orcières",
+    "latitude": 44.69584,
+    "longitude": 6.3217,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire du Baron",
+    "ville": "Orléans",
+    "adresse": "25ter Boulevard Jean Jaurès, 45000 Orléans",
+    "latitude": 47.90288,
+    "longitude": 1.89342,
+    "clubResident": "Renards d'Orléans",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire Pailleron",
+    "ville": "Paris",
+    "adresse": "32 Rue Edouard Pailleron, 75019 Paris",
+    "latitude": 48.88068,
+    "longitude": 2.37813,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Sonja-Henie",
+    "ville": "Paris",
+    "adresse": "8 Boulevard de Bercy, 75012 Paris",
+    "latitude": 48.8391,
+    "longitude": 2.37949,
+    "clubResident": "Français volants de Paris",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Petit-Caux",
+    "ville": "Petit-Caux",
+    "adresse": "Rue de l'Ancienne Foire SAINT-MARTIN-EN-CAMPAGNE, 76370 Petit-Caux",
+    "latitude": 49.95797,
+    "longitude": 1.22767,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Poitiers",
+    "ville": "Poitiers",
+    "adresse": "54 avenues jacques coeur, 86000 Poitiers",
+    "latitude": 46.57052,
+    "longitude": 0.37027,
+    "clubResident": "Dragons de Poitiers",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire olympique de Pralognan",
+    "ville": "Pralognan-la-Vanoise",
+    "adresse": "Route du plateau, 73710 Pralognan-la-Vanoise",
+    "latitude": 45.3775,
+    "longitude": 6.7225,
+    "clubResident": "HCMP Courchevel Méribel Pralognan",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de l'Espace des Mondes Polaires",
+    "ville": "Prémanon",
+    "adresse": "146 Rue de la Croix de la Teppe, 39220 Prémanon",
+    "latitude": 46.46099,
+    "longitude": 6.0293,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Albert 1er",
+    "ville": "Reims",
+    "adresse": "1 Boulevard Albert 1er, 51100 Reims",
+    "latitude": 49.26582,
+    "longitude": 4.00943,
+    "clubResident": "Phénix de Reims",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire Jacques-Barot",
+    "ville": "Reims",
+    "adresse": "Avenue François Mauriac, 51100 Reims",
+    "latitude": 49.2332,
+    "longitude": 4.00355,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Le Blizz",
+    "ville": "Rennes",
+    "adresse": "8 Avenue des Gayeulles, 35700 Rennes",
+    "latitude": 48.13254,
+    "longitude": -1.65067,
+    "clubResident": "Cormorans de Rennes",
+    "niveauClub": "d3"
+  },
+  {
+    "nom": "Patinoire de Rezé",
+    "ville": "Rezé",
+    "adresse": "Rue de la Trocardière, 44400 Rezé",
+    "latitude": 47.18236,
+    "longitude": -1.57234,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Risoul",
+    "ville": "Risoul",
+    "adresse": "Risoul, 05600 Risoul",
+    "latitude": 44.62388,
+    "longitude": 6.63659,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Fontalon",
+    "ville": "Roanne",
+    "adresse": "25 Rue des Vernes, 42300 Roanne",
+    "latitude": 46.03174,
+    "longitude": 4.04857,
+    "clubResident": "Renards de Roanne",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Complexe Piscine Patinoire Alain Calmat",
+    "ville": "Romorantin-Lanthenay",
+    "adresse": "16 Avenue de Paris, 41200 Romorantin-Lanthenay",
+    "latitude": 47.36844,
+    "longitude": 1.73771,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de l'Île Lacroix",
+    "ville": "Rouen",
+    "adresse": "1 Rue Sainte-Amélie, 76100 Rouen",
+    "latitude": 49.43067,
+    "longitude": 1.10345,
+    "clubResident": "Dragons de Rouen",
+    "niveauClub": "magnus"
+  },
+  {
+    "nom": "Patinoire de Saint-Étienne",
+    "ville": "Saint-Étienne",
+    "adresse": "45 bld Jules Janin, 42000 Saint-Étienne",
+    "latitude": 45.44823,
+    "longitude": 4.39614,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Saint-Étienne-de-Tinée",
+    "ville": "Saint-Étienne-de-Tinée",
+    "adresse": "Auron, 06660 Saint-Étienne-de-Tinée",
+    "latitude": 44.22528,
+    "longitude": 6.93167,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Saint-Gervais",
+    "ville": "Saint-Gervais-les-Bains",
+    "adresse": "77 Impasse de la Cascade, 74170 Saint-Gervais-les-Bains",
+    "latitude": 45.88806,
+    "longitude": 6.71361,
+    "clubResident": "Yétis du Mont-Blanc",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire de Saint-Lary-Soulan",
+    "ville": "Saint-Lary-Soulan",
+    "adresse": "Rue de la piscine, 65170 Saint-Lary-Soulan",
+    "latitude": 42.81714,
+    "longitude": 0.32139,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Ludique",
+    "ville": "Saint-Martin-Boulogne",
+    "adresse": "7 Rue du Mont Joie, 62280 Saint-Martin-Boulogne",
+    "latitude": 50.731,
+    "longitude": 1.64395,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Saint-Pierre",
+    "ville": "Saint-Pierre",
+    "adresse": "Boulevard Louis Héron de Ville Fosse, 97500 Saint-Pierre",
+    "latitude": 46.77494,
+    "longitude": -56.17992,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Saint-Quentin",
+    "ville": "Saint-Quentin",
+    "adresse": "4 Rue Lamartine, 02100 Saint-Quentin",
+    "latitude": 49.83911,
+    "longitude": 3.28474,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Saint-Yrieix-sur-Charente",
+    "ville": "Saint-Yrieix-sur-Charente",
+    "adresse": "189 Rue des Mesniers, 16710 Saint-Yrieix-sur-Charente",
+    "latitude": 45.68488,
+    "longitude": 0.14488,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Samoëns",
+    "ville": "Samoëns",
+    "adresse": "155 Route des drugères, 74340 Samoëns",
+    "latitude": 46.08222,
+    "longitude": 6.72129,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Polarys",
+    "ville": "Sin-le-Noble",
+    "adresse": "90 Rue Joséphine Baker, 59450 Sin-le-Noble",
+    "latitude": 50.35177,
+    "longitude": 3.10179,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de l'Iceberg",
+    "ville": "Strasbourg",
+    "adresse": "1 Rue Pierre Nuss, 67200 Strasbourg",
+    "latitude": 48.58994,
+    "longitude": 7.72609,
+    "clubResident": "Étoile noire de Strasbourg",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire Alex-Jany",
+    "ville": "Toulouse",
+    "adresse": "7 Chemin du Verdon, 31500 Toulouse",
+    "latitude": 43.6241,
+    "longitude": 1.4785,
+    "clubResident": "Bélougas de Toulouse-Blagnac",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire de Bellevue",
+    "ville": "Toulouse",
+    "adresse": "69ter Route de Narbonne, 31400 Toulouse",
+    "latitude": 43.56754,
+    "longitude": 1.4531,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Tours",
+    "ville": "Tours",
+    "adresse": "29 Rue de l'Elysée, 37000 Tours",
+    "latitude": 47.38307,
+    "longitude": 0.69443,
+    "clubResident": "Remparts de Tours",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire des 3 Seine",
+    "ville": "Troyes",
+    "adresse": "12 Boulevard Jules Guesde, 10000 Troyes",
+    "latitude": 48.29265,
+    "longitude": 4.08151,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Uvernet-Fours",
+    "ville": "Uvernet-Fours",
+    "adresse": "Pra loup, 04400 Uvernet-Fours",
+    "latitude": 44.37024,
+    "longitude": 6.60168,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Aire de sports de glace ludique (patinoire d'hiver)",
+    "ville": "Val-Cenis",
+    "adresse": "Route de l’Iseran, 73480 Val-Cenis",
+    "latitude": 45.29122,
+    "longitude": 6.91695,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Val-Cenis",
+    "ville": "Val-Cenis",
+    "adresse": "La Madeleine, 73480 Val-Cenis",
+    "latitude": 45.28458,
+    "longitude": 6.88173,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire découverte",
+    "ville": "Val-d'Isère",
+    "adresse": "Rue Noël Machet, 73150 Val-d'Isère",
+    "latitude": 45.44865,
+    "longitude": 6.97825,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Jo Boyadjian",
+    "ville": "Valence",
+    "adresse": "Allee Raymond Mias, 26000 Valence",
+    "latitude": 44.93681,
+    "longitude": 4.90282,
+    "clubResident": "Lynx de Valence",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire couverte",
+    "ville": "Valloire",
+    "adresse": "Valloire, 73450 Valloire",
+    "latitude": 45.16722,
+    "longitude": 6.43056,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Patinium",
+    "ville": "Vannes",
+    "adresse": "6 rue georges caldray, 56000 Vannes",
+    "latitude": 47.66305,
+    "longitude": -2.77867,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire de Vaujany",
+    "ville": "Vaujany",
+    "adresse": "95 Route des Combes, 38114 Vaujany",
+    "latitude": 45.15641,
+    "longitude": 6.07965,
+    "clubResident": "Grizzlys de Vaujany (Grenoble II)",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire André-Ravix",
+    "ville": "Villard-de-Lans",
+    "adresse": "95 Chemin de la Patinoire, 38250 Villard-de-Lans",
+    "latitude": 45.0726,
+    "longitude": 5.55114,
+    "clubResident": "Ours de Villard-de-Lans",
+    "niveauClub": "d1"
+  },
+  {
+    "nom": "Patinoire des Lacs de l'Essonne",
+    "ville": "Viry-Châtillon",
+    "adresse": "31 Avenue du General de Gaulle, 91170 Viry-Châtillon",
+    "latitude": 48.67402,
+    "longitude": 2.3864,
+    "clubResident": "Jets d'Évry Viry",
+    "niveauClub": "d2"
+  },
+  {
+    "nom": "Patinoire municipale de Vitry-sur-Seine",
+    "ville": "Vitry-sur-Seine",
+    "adresse": "31 Rue Ampere, 94400 Vitry-sur-Seine",
+    "latitude": 48.78391,
+    "longitude": 2.39756,
+    "clubResident": "",
+    "niveauClub": "loisirs"
+  },
+  {
+    "nom": "Patinoire Serge-Charles",
+    "ville": "Wasquehal",
+    "adresse": "Rue du Molinel, 59290 Wasquehal",
+    "latitude": 50.67692,
+    "longitude": 3.12334,
+    "clubResident": "Lions de Wasquehal",
+    "niveauClub": "d2"
+  }
+]
