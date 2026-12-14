@@ -2,113 +2,232 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RefLexion</title>
-<meta name="description" content="L'application des arbitres et juges de lignes de hockey sur glace : ta saison, tes replays analysés, tes statistiques.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RefLexion · l'appli des officiels de hockey sur glace</title>
+<meta name="description" content="Ta saison d'arbitre, tes replays revus action par action et tes statistiques, sur iPhone, Android et le web.">
+<meta name="theme-color" content="#05070f">
 <link rel="icon" href="images/icone.png">
+<link rel="apple-touch-icon" href="images/icone.png">
+<meta property="og:title" content="RefLexion">
+<meta property="og:description" content="L'appli des arbitres et juges de lignes de hockey sur glace.">
+<meta property="og:image" content="images/ecran-saison.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
+
+<nav class="barre">
+  <a class="marque" href="#haut"><img src="images/icone.png" alt="" width="32" height="32"><span>RefLexion</span></a>
+  <div class="liens">
+    <a href="#fonctions">Fonctions</a>
+    <a href="#technologie">Technologie</a>
+    <a class="cta" href="#installer">Installer</a>
+  </div>
+</nav>
+
+<header class="hero" id="haut">
+  <div class="aurore" aria-hidden="true"><span></span><span></span><span></span></div>
   <svg class="glace" viewBox="0 0 600 300" aria-hidden="true">
-    <rect x="10" y="10" width="580" height="280" rx="120" fill="none" stroke="currentColor" stroke-width="4"/>
-    <line x1="300" y1="10" x2="300" y2="290" stroke="#e5484d" stroke-width="5"/>
-    <line x1="205" y1="10" x2="205" y2="290" stroke="#3e8bff" stroke-width="6"/>
-    <line x1="395" y1="10" x2="395" y2="290" stroke="#3e8bff" stroke-width="6"/>
-    <circle cx="300" cy="150" r="38" fill="none" stroke="currentColor" stroke-width="4"/>
-    <circle cx="110" cy="85" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
-    <circle cx="110" cy="215" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
-    <circle cx="490" cy="85" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
-    <circle cx="490" cy="215" r="30" fill="none" stroke="currentColor" stroke-width="3"/>
-    <line x1="45" y1="30" x2="45" y2="270" stroke="#e5484d" stroke-width="3"/>
-    <line x1="555" y1="30" x2="555" y2="270" stroke="#e5484d" stroke-width="3"/>
+    <rect x="10" y="10" width="580" height="280" rx="120" fill="none" stroke="currentColor" stroke-width="2"/>
+    <line x1="300" y1="10" x2="300" y2="290" stroke="#ff5a6a" stroke-width="3"/>
+    <line x1="205" y1="10" x2="205" y2="290" stroke="#4f8cff" stroke-width="4"/>
+    <line x1="395" y1="10" x2="395" y2="290" stroke="#4f8cff" stroke-width="4"/>
+    <circle cx="300" cy="150" r="38" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="110" cy="85" r="30" fill="none" stroke="#ff5a6a" stroke-width="2"/>
+    <circle cx="110" cy="215" r="30" fill="none" stroke="#ff5a6a" stroke-width="2"/>
+    <circle cx="490" cy="85" r="30" fill="none" stroke="#ff5a6a" stroke-width="2"/>
+    <circle cx="490" cy="215" r="30" fill="none" stroke="#ff5a6a" stroke-width="2"/>
   </svg>
-  <div class="contenu">
-    <img class="icone" src="images/icone.png" alt="" width="112" height="112">
-    <h1>RefLexion</h1>
-    <p class="accroche">L'appli des arbitres et juges de lignes de hockey sur glace. Ta saison, tes replays revus action par action, tes statistiques.</p>
-    <div class="boutons">
-      <a class="bouton iphone" id="installer-iphone" href="#iphone">
-        <span class="titre">Télécharger pour iPhone</span>
-        <span class="detail">S'installe avec SideStore</span>
-      </a>
-      <a class="bouton android" href="telechargements/RefLexion.apk" download>
-        <span class="titre">Télécharger pour Android</span>
-        <span class="detail">Fichier APK</span>
-      </a>
+
+  <div class="hero-grille">
+    <div class="hero-texte">
+      <p class="pastille">Saison 2026-2027 · gratuite</p>
+      <h1>Revois chaque décision.<br><span class="degrade">Progresse à chaque match.</span></h1>
+      <p class="accroche">L'appli des arbitres et juges de lignes de hockey sur glace. Tes désignations, tes replays annotés à la seconde près et tes statistiques, synchronisés entre ton iPhone, ton Android et le web.</p>
+      <div class="boutons">
+        <a class="bouton iphone" href="#installer" data-plateforme="iphone">
+          <span class="titre">iPhone</span>
+          <span class="detail">Sur l'écran d'accueil, sans App Store</span>
+        </a>
+        <a class="bouton android" href="telechargements/RefLexion.apk" download data-plateforme="android">
+          <span class="titre">Android</span>
+          <span class="detail">Fichier APK, 2,4 Mo</span>
+        </a>
+      </div>
+      <p class="mini">Ou <a href="app/">ouvre la version web</a> dans ton navigateur, sur n'importe quel appareil.</p>
     </div>
-    <p class="version">Version 1.0, gratuite. iPhone : iOS 26 minimum. <a href="#iphone">Première installation sur iPhone</a></p>
+
+    <div class="hero-telephones" aria-hidden="true">
+      <div class="telephone arriere"><img src="images/ecran-stats.jpg" alt="" width="600" height="1298"></div>
+      <div class="telephone avant"><img src="images/ecran-saison.jpg" alt="" width="600" height="1298"></div>
+      <div class="bulle b1"><strong>71 %</strong><span>bonnes décisions</span></div>
+      <div class="bulle b2"><strong>Synchronisé</strong><span>iPhone · Android · web</span></div>
+    </div>
   </div>
 </header>
 
+<section class="chiffres">
+  <div><strong>3</strong><span>plateformes, un seul compte</span></div>
+  <div><strong>1 s</strong><span>précision d'un marquage</span></div>
+  <div><strong>0 €</strong><span>pas d'abonnement</span></div>
+  <div><strong>FFHG</strong><span>pensée pour ses officiels</span></div>
+</section>
+
 <main>
-  <section class="presentation">
-    <div class="texte">
-      <h2>Ce que fait l'appli</h2>
-      <p>Tu notes tes désignations, la patinoire et le score. Le bilan de saison compte tes matchs joués et ton taux de bonnes décisions.</p>
-      <p>Pendant le replay, un bouton Marquer enregistre le moment exact. En mode large, le téléphone passe en paysage avec pause, retour de 10 secondes et avance de 10 s, 30 s ou 1 minute au centre de l'écran. Chaque marquage met la vidéo en pause et se qualifie en deux touches : bonne, discutable ou mauvaise décision, puis le type d'action.</p>
-      <p>Les statistiques regroupent tes décisions par type d'action, zone de la glace et compétition. La carte montre les patinoires où tu as officié.</p>
+  <section class="fonctions" id="fonctions">
+    <p class="sur-titre">Fonctions</p>
+    <h2>Tout ton suivi d'officiel, au même endroit.</h2>
+
+    <div class="bento">
+      <article class="carte large bleu">
+        <div class="carte-texte">
+          <h3>Ta saison en un coup d'œil</h3>
+          <p>Matchs joués, taux de bonnes décisions, prochain match avec la photo de la patinoire et l'heure de départ conseillée.</p>
+        </div>
+        <div class="ecran"><img src="images/ecran-saison.jpg" alt="Écran Saison de RefLexion" loading="lazy" width="600" height="1298"></div>
+      </article>
+
+      <article class="carte violet">
+        <div class="carte-texte">
+          <h3>Replay annoté</h3>
+          <p>Un bouton Marquer fige le moment exact. En mode large : pause, −10 s, +10 s, +30 s, +1 min au centre de l'écran.</p>
+        </div>
+        <div class="ecran"><img src="images/ecran-match.jpg" alt="Fiche d'un match avec le bouton Analyser le replay" loading="lazy" width="600" height="1298"></div>
+      </article>
+
+      <article class="carte vert">
+        <div class="carte-texte">
+          <h3>Statistiques qui parlent</h3>
+          <p>Bonnes décisions par match, série en cours, pénalités les plus sifflées, filtres par compétition et par rôle.</p>
+        </div>
+        <div class="ecran"><img src="images/ecran-stats.jpg" alt="Écran Statistiques" loading="lazy" width="600" height="1298"></div>
+      </article>
+
+      <article class="carte large orange">
+        <div class="carte-texte">
+          <h3>Toutes tes patinoires sur la carte</h3>
+          <p>Chaque patinoire où tu as officié, filtrée par niveau, avec sa fiche, son club résident et l'itinéraire.</p>
+        </div>
+        <div class="ecran"><img src="images/ecran-carte.jpg" alt="Carte des patinoires" loading="lazy" width="600" height="1298"></div>
+      </article>
     </div>
-    <img class="capture" src="images/saison.png" alt="Écran Saison de RefLexion avec le bilan de la saison 2026-2027" width="362" height="784">
+
+    <div class="etapes-qualif">
+      <div><span class="num">1</span><h4>Marque</h4><p>La vidéo se met en pause toute seule.</p></div>
+      <div><span class="num">2</span><h4>Qualifie</h4><p>Bonne, discutable ou mauvaise, puis le type d'action.</p></div>
+      <div><span class="num">3</span><h4>Analyse</h4><p>Les stats se mettent à jour et le bilan PDF est prêt.</p></div>
+    </div>
   </section>
 
-  <section class="installation" id="iphone">
-    <h2>Installer sur iPhone</h2>
-    <p class="alerte" id="sans-sidestore" hidden>SideStore n'est pas encore installé sur ce téléphone. Suis d'abord les étapes « Première fois » ci-dessous, puis touche à nouveau le bouton orange.</p>
-    <p>L'appli n'est pas sur l'App Store. Elle s'installe avec SideStore, une appli gratuite qui signe RefLexion avec ton identifiant Apple. Apple limite cette signature à 7 jours, mais SideStore la renouvelle tout seul sur le téléphone : tu n'as rien à refaire tant que SideStore reste installé.</p>
+  <section class="technologie" id="technologie">
+    <p class="sur-titre">Technologie</p>
+    <h2>Construite avec ce qui se fait de plus récent.</h2>
+    <p class="intro">Deux applis natives écrites pour leur plateforme et une appli web installable, reliées par la même base de données.</p>
 
-    <h3>Tu as déjà SideStore</h3>
-    <p>Ouvre LocalDevVPN et touche Connect, puis touche le bouton orange « Télécharger pour iPhone » en haut de cette page depuis ton iPhone. SideStore s'ouvre et installe RefLexion.</p>
-
-    <h3>Première fois : installer SideStore</h3>
-    <p>Cette étape demande un ordinateur une seule fois, Windows, Mac ou Linux, et un câble. Ensuite tout se fait depuis l'iPhone.</p>
-    <ol>
-      <li>Sur l'iPhone, installe LocalDevVPN depuis l'App Store.</li>
-      <li>Sur l'ordinateur, installe <a href="https://iloader.app">iloader</a>, branche l'iPhone et accepte « Faire confiance à cet ordinateur ».</li>
-      <li>Dans iloader, connecte-toi avec ton identifiant Apple, choisis ton iPhone puis « Install SideStore (Stable) ».</li>
-      <li>Sur l'iPhone, ouvre Réglages, Général, VPN et gestion de l'appareil, touche ton identifiant Apple puis « Faire confiance ».</li>
-      <li>Active le mode développeur si l'iPhone le demande (Réglages, Confidentialité et sécurité, Mode développeur), puis redémarre.</li>
-      <li>Ouvre LocalDevVPN et touche Connect, puis ouvre SideStore et connecte-toi avec le même identifiant Apple.</li>
-      <li>Reviens sur cette page depuis l'iPhone et touche « Télécharger pour iPhone ».</li>
-    </ol>
-    <p class="note">Le guide complet de SideStore est sur <a href="https://docs.sidestore.io/docs/installation/install">docs.sidestore.io</a>. Garde LocalDevVPN connecté quand SideStore installe ou renouvelle une appli. Avec un identifiant Apple gratuit, la montre et les widgets ne sont pas inclus ; le reste de l'appli est identique. Tu peux aussi <a href="telechargements/RefLexion.ipa" download>télécharger le fichier RefLexion.ipa</a> et l'ouvrir dans SideStore.</p>
+    <div class="techs">
+      <div class="tech ios"><h3>iOS 26</h3><p>Swift 6 et SwiftUI, avec le nouveau style Liquid Glass d'Apple. Données locales avec SwiftData.</p><ul><li>Swift 6</li><li>SwiftUI</li><li>SwiftData</li><li>Liquid Glass</li></ul></div>
+      <div class="tech android"><h3>Android 15</h3><p>Kotlin et Jetpack Compose, lecteur vidéo Media3, la même logique métier testée que sur iPhone.</p><ul><li>Kotlin</li><li>Compose</li><li>Media3</li><li>SQLite</li></ul></div>
+      <div class="tech web"><h3>Web</h3><p>Application web progressive : elle s'installe sur l'écran d'accueil, s'ouvre en plein écran et marche hors ligne.</p><ul><li>PWA</li><li>Service worker</li><li>Preact</li><li>Hors ligne</li></ul></div>
+      <div class="tech nuage"><h3>Synchronisation</h3><p>Ton compte relie tes appareils. Chaque utilisateur ne peut lire que ses propres données, protégées côté serveur.</p><ul><li>Supabase</li><li>PostgreSQL</li><li>Sécurité par ligne</li></ul></div>
+    </div>
   </section>
 
-  <section class="installation" id="android">
-    <h2>Installer sur Android</h2>
-    <ol>
-      <li>Sur le téléphone, télécharge <a href="telechargements/RefLexion.apk" download>RefLexion.apk</a>.</li>
-      <li>Ouvre le fichier depuis les notifications ou l'appli Fichiers.</li>
-      <li>Si Android bloque l'installation, autorise ton navigateur à installer des applications inconnues, puis rouvre le fichier.</li>
-    </ol>
-    <p class="note">Pas de limite de durée sur Android. Pour passer d'un téléphone à l'autre, exporte une sauvegarde depuis les réglages de l'appli et importe-la sur le nouveau.</p>
+  <section class="installer" id="installer">
+    <p class="sur-titre">Installer</p>
+    <h2>Prête en moins d'une minute.</h2>
+
+    <div class="onglets" role="tablist">
+      <button role="tab" id="onglet-iphone" aria-selected="true" aria-controls="panneau-iphone">iPhone</button>
+      <button role="tab" id="onglet-android" aria-selected="false" aria-controls="panneau-android">Android</button>
+    </div>
+
+    <div class="panneau" id="panneau-iphone" role="tabpanel" aria-labelledby="onglet-iphone">
+      <div class="guide">
+        <ol class="pas">
+          <li><span class="num">1</span><div><h4>Ouvre l'app dans Safari</h4><p>Depuis ton iPhone, touche le bouton ci-dessous.</p></div></li>
+          <li><span class="num">2</span><div><h4>Touche Partager</h4><p>Le carré avec la flèche vers le haut, en bas de Safari (ou dans le menu « … »).</p></div></li>
+          <li><span class="num">3</span><div><h4>« Sur l'écran d'accueil »</h4><p>Puis « Ajouter ». L'icône RefLexion apparaît à côté de tes autres applis.</p></div></li>
+          <li><span class="num">4</span><div><h4>Connecte-toi</h4><p>Avec le même compte que sur Android : tes matchs te suivent.</p></div></li>
+        </ol>
+        <a class="bouton iphone grand" href="app/">Ouvrir RefLexion dans Safari</a>
+        <p class="note" id="note-ordi">Tu lis cette page sur un ordinateur ? Ouvre <strong>lbordachar.github.io/reflexion</strong> sur ton iPhone.</p>
+      </div>
+      <div class="maquette-ajout" aria-hidden="true">
+        <div class="feuille">
+          <div class="ligne"><span>Copier</span></div>
+          <div class="ligne"><span>Ajouter aux favoris</span></div>
+          <div class="ligne active"><span>Sur l'écran d'accueil</span><b>+</b></div>
+          <div class="ligne"><span>Imprimer</span></div>
+        </div>
+        <img class="icone-flottante" src="images/icone.png" alt="" width="96" height="96">
+      </div>
+      <p class="limite">Sur iPhone, la version web ne pilote pas le lecteur HockeyFrance.TV : la vidéo s'ouvre dans un autre onglet et tu marques avec un chrono. Avec une vidéo enregistrée sur ton téléphone, tout fonctionne comme dans l'appli.</p>
+    </div>
+
+    <div class="panneau" id="panneau-android" role="tabpanel" aria-labelledby="onglet-android" hidden>
+      <div class="guide">
+        <ol class="pas">
+          <li><span class="num">1</span><div><h4>Télécharge l'APK</h4><p>Depuis ton téléphone Android, touche le bouton ci-dessous.</p></div></li>
+          <li><span class="num">2</span><div><h4>Ouvre le fichier</h4><p>Depuis la notification de téléchargement ou l'appli Fichiers.</p></div></li>
+          <li><span class="num">3</span><div><h4>Autorise l'installation</h4><p>Si Android bloque, autorise ton navigateur à installer des applis, puis rouvre le fichier.</p></div></li>
+          <li><span class="num">4</span><div><h4>Connecte-toi</h4><p>Avec le même compte que sur iPhone pour retrouver ta saison.</p></div></li>
+        </ol>
+        <a class="bouton android grand" href="telechargements/RefLexion.apk" download>Télécharger RefLexion.apk</a>
+        <p class="note">Aucune limite de durée. Les mises à jour s'installent par-dessus, sans perdre tes données.</p>
+      </div>
+      <div class="maquette-android" aria-hidden="true">
+        <div class="telephone"><img src="images/ecran-match.jpg" alt="" loading="lazy" width="600" height="1298"></div>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer>
-  <p>RefLexion, faite par un officiel de la FFHG pour les officiels. Appli indépendante, sans lien avec la Fédération française de hockey sur glace.</p>
+  <img src="images/icone.png" alt="" width="40" height="40">
+  <p>RefLexion, faite par un officiel de la FFHG pour les officiels.<br>Appli indépendante, sans lien avec la Fédération française de hockey sur glace.</p>
 </footer>
+
 <script>
-  // Lien direct vers SideStore. Si SideStore n'est pas installé, la page reste affichée :
-  // on descend alors vers le guide de première installation.
   (function () {
-    var bouton = document.getElementById('installer-iphone');
-    var ipa = new URL('telechargements/RefLexion.ipa', location.href).href;
-    var estIphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (!estIphone || location.protocol !== 'https:') return;
-    bouton.addEventListener('click', function (e) {
-      e.preventDefault();
-      var quitte = false;
-      var surQuitte = function () { if (document.hidden) quitte = true; };
-      document.addEventListener('visibilitychange', surQuitte);
-      window.location.href = 'sidestore://install?url=' + encodeURIComponent(ipa);
-      setTimeout(function () {
-        document.removeEventListener('visibilitychange', surQuitte);
-        if (quitte) return;
-        document.getElementById('sans-sidestore').hidden = false;
-        document.getElementById('iphone').scrollIntoView({ behavior: 'smooth' });
-      }, 2000);
+    var ua = navigator.userAgent;
+    var estIphone = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var estAndroid = /Android/.test(ua);
+
+    // Onglets iPhone / Android
+    var onglets = document.querySelectorAll('[role=tab]');
+    function choisir(id) {
+      onglets.forEach(function (o) {
+        var actif = o.id === 'onglet-' + id;
+        o.setAttribute('aria-selected', actif);
+        document.getElementById(o.getAttribute('aria-controls')).hidden = !actif;
+      });
+    }
+    onglets.forEach(function (o) {
+      o.addEventListener('click', function () { choisir(o.id.replace('onglet-', '')); });
     });
+    if (estAndroid) choisir('android');
+    document.querySelectorAll('[data-plateforme=iphone]').forEach(function (a) {
+      a.addEventListener('click', function () { choisir('iphone'); });
+    });
+
+    if (estIphone || estAndroid) document.getElementById('note-ordi').hidden = true;
+
+    // Apparition au défilement
+    var aAnimer = document.querySelectorAll('.carte, .tech, .etapes-qualif > div, .pas li, .chiffres > div');
+    if ('IntersectionObserver' in window) {
+      aAnimer.forEach(function (el) { el.classList.add('apparait'); });
+      var obs = new IntersectionObserver(function (entrees) {
+        entrees.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      aAnimer.forEach(function (el) { obs.observe(el); });
+    }
+
+    // Barre du haut opaque après le défilement
+    var barre = document.querySelector('.barre');
+    function majBarre() { barre.classList.toggle('pleine', window.scrollY > 24); }
+    window.addEventListener('scroll', majBarre, { passive: true });
+    majBarre();
   })();
 </script>
 </body>
