@@ -10,7 +10,7 @@ import { nouvelIdentifiant, maintenant, Coordonnees, Saison } from './temps.js';
 
 export const Reglages = (o = {}) => ({
   identifiant: nouvelIdentifiant(), adresseDomicile: '', latitudeDomicile: 0, longitudeDomicile: 0,
-  tauxKilometrique: 0.35, heureRappelVeille: 19, margeAvantCoupEnvoiMinutes: 75, delaiRappelAnalyseHeures: 2,
+  tauxKilometrique: 0.35, heureRappelVeille: 19, margeAvantCoupEnvoiMinutes: 90, delaiRappelAnalyseHeures: 2,
   catalogueInitialise: false, patinoiresInitialisees: false, ...o,
 });
 export const domicile = (r) => (r.latitudeDomicile !== 0 || r.longitudeDomicile !== 0 ? new Coordonnees(r.latitudeDomicile, r.longitudeDomicile) : null);
