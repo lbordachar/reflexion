@@ -42,7 +42,7 @@ export function AccueilCompte() {
   }
 
   return html`<div class="accueil-compte">
-    <img class="logo" src="icones/icone-180.png" alt="" />
+    <svg class="logo-hockeyeur" width="76" height="76" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="41" cy="11" r="5.5" fill="currentColor" stroke="none"/><path d="M37 20 L27 33" stroke-width="9"/><path d="M35 22 L45 29 L49 34" stroke-width="4.5"/><path d="M33 25 L39 33" stroke-width="4.5"/><path d="M27 33 L19 41 L10 42" stroke-width="5.5"/><path d="M27 33 L33 43 L29 53" stroke-width="5.5"/><path d="M42 26 L55 55 L63 55" stroke-width="3"/><path d="M6 46 L14 46" stroke-width="2.5"/><path d="M25 57 L33 57" stroke-width="2.5"/></svg>
     <h1>RefLexion</h1>
     <p class="accroche">Ton suivi d'arbitre, sur tous tes appareils.</p>
     <${Messages} />

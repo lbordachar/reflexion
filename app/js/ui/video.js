@@ -472,6 +472,8 @@ function ModeLarge({ m }) {
       <span class="bouton-sombre timecode-large">${Timecode.precis(m.temps)}</span>
       <button class="bouton-sombre quitter-large" aria-label="Quitter le mode large" onClick=${quitter}>Quitter</button>
       <div class="centre-large">
+        ${rond('−1 min', () => m.sauter(-60), 'Reculer d\'une minute')}
+        ${rond('−30', () => m.sauter(-30), 'Reculer de 30 secondes')}
         ${rond('−10', () => m.sauter(-10), 'Reculer de 10 secondes')}
         <button class="rond-large lecture" aria-label=${m.enPause ? 'Lecture' : 'Pause'} onClick=${action(() => m.basculer())}>${m.enPause ? '▶' : '❚❚'}</button>
         ${rond('+10', () => m.sauter(10), 'Avancer de 10 secondes')}
