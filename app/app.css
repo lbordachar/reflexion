@@ -131,7 +131,7 @@ a { color: var(--bleu); text-decoration: none; }
 /* ---------- Cartes de couleur ---------- */
 .carte-bilan {
   margin: 0 16px 18px; border-radius: 22px; overflow: hidden; color: #fff; position: relative; padding: 18px;
-  background: linear-gradient(135deg, var(--indigo), #2E2A8C); box-shadow: 0 10px 24px rgba(88,86,214,.35);
+  background: linear-gradient(135deg, #3478F6, #0848B4); box-shadow: 0 10px 24px rgba(10,80,200,.35);
 }
 .carte-bilan .surtitre { font-size: 12px; font-weight: 700; letter-spacing: 1.2px; opacity: .85; }
 .carte-bilan .chiffres { display: flex; gap: 12px; margin-top: 10px; position: relative; }
@@ -294,3 +294,32 @@ a { color: var(--bleu); text-decoration: none; }
 @media (min-width: 700px) {
   .ecran, .accueil-compte { max-width: 700px; margin: 0 auto; }
 }
+
+/* Mode large : même disposition que l'iPhone et Android */
+.calque-large { position: fixed; inset: 0; z-index: 81; }
+.chrono-large { position: absolute; inset: 0; display: flex; align-items: flex-start; padding-top: calc(var(--haut) + 70px); justify-content: center; color: #fff; font-size: 64px; font-weight: 200; font-variant-numeric: tabular-nums; background: #000; }
+.toucher-large { position: absolute; inset: 0; }
+.commandes-large { position: absolute; inset: 0; pointer-events: none; }
+.commandes-large > * { pointer-events: auto; }
+.timecode-large { position: absolute; top: calc(var(--haut) + 12px); left: calc(env(safe-area-inset-left) + 16px); font-variant-numeric: tabular-nums; }
+.quitter-large { position: absolute; top: calc(var(--haut) + 12px); right: calc(env(safe-area-inset-right) + 16px); }
+.centre-large { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 14px; }
+.rond-large { width: 58px; height: 58px; border: 0; border-radius: 50%; padding: 0; color: #fff; font-weight: 700; font-size: 15px; background: rgba(60,60,67,.62); box-shadow: 0 0 0 1px rgba(255,255,255,.14) inset; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.rond-large.lecture { width: 76px; height: 76px; font-size: 28px; }
+.marquer-large { position: absolute; right: calc(env(safe-area-inset-right) + 16px); top: 50%; transform: translateY(-50%); width: 104px; height: 104px; border: 0; border-radius: 50%; background: var(--orange); box-shadow: 0 10px 30px rgba(255,149,0,.45); color: #fff; font-weight: 700; font-size: 17px; }
+.marquer-large:disabled { opacity: .4; }
+@media (orientation: portrait) {
+  .centre-large { gap: 8px; }
+  .rond-large { width: 50px; height: 50px; font-size: 13px; }
+  .rond-large.lecture { width: 64px; height: 64px; }
+  .marquer-large { top: auto; transform: none; bottom: calc(var(--bas) + 24px); right: 50%; margin-right: -52px; }
+}
+
+/* Alignement sur l'iPhone : boutons ronds du haut en noir, écran de connexion en capsules grises */
+.capsule-verre.rond { color: var(--texte); }
+.accueil-compte .bouton-plein { border-radius: 999px; padding: 16px; font-size: 17px; }
+.accueil-compte .bouton-plein:disabled { opacity: 1; background: rgba(120,120,128,.16); color: rgba(60,60,67,.3); }
+.accueil-compte .bouton-google { border: 0; border-radius: 999px; padding: 16px; font-size: 17px; background: rgba(120,120,128,.16); color: var(--bleu); }
+.accueil-compte .bouton-secondaire { background: none; font-weight: 700; font-size: 17px; }
+.accueil-compte .ou { display: flex; align-items: center; gap: 12px; margin: 6px 16px 14px; }
+.accueil-compte .ou::before, .accueil-compte .ou::after { content: ""; flex: 1; height: .5px; background: var(--separateur); }
