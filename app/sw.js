@@ -1,6 +1,6 @@
 // Service worker : l'app s'ouvre hors connexion. Les fichiers de l'app sont servis depuis le cache
 // puis mis à jour en arrière-plan ; les tuiles de carte et Supabase passent par le réseau.
-const VERSION = 'reflexion-v3';
+const VERSION = 'reflexion-v4';
 const FICHIERS = [
   './', 'index.html', 'app.css', 'manifest.webmanifest',
   'icones/icone-180.png', 'icones/icone-192.png', 'icones/icone-512.png',

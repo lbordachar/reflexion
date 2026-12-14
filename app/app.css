@@ -303,15 +303,15 @@ a { color: var(--bleu); text-decoration: none; }
 .commandes-large > * { pointer-events: auto; }
 .timecode-large { position: absolute; top: calc(var(--haut) + 12px); left: calc(env(safe-area-inset-left) + 16px); font-variant-numeric: tabular-nums; }
 .quitter-large { position: absolute; top: calc(var(--haut) + 12px); right: calc(env(safe-area-inset-right) + 16px); }
-.centre-large { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 14px; }
+.centre-large { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 10px; }
 .rond-large { width: 58px; height: 58px; border: 0; border-radius: 50%; padding: 0; color: #fff; font-weight: 700; font-size: 15px; background: rgba(60,60,67,.62); box-shadow: 0 0 0 1px rgba(255,255,255,.14) inset; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .rond-large.lecture { width: 76px; height: 76px; font-size: 28px; }
 .marquer-large { position: absolute; right: calc(env(safe-area-inset-right) + 16px); top: 50%; transform: translateY(-50%); width: 104px; height: 104px; border: 0; border-radius: 50%; background: var(--orange); box-shadow: 0 10px 30px rgba(255,149,0,.45); color: #fff; font-weight: 700; font-size: 17px; }
 .marquer-large:disabled { opacity: .4; }
 @media (orientation: portrait) {
-  .centre-large { gap: 8px; }
-  .rond-large { width: 50px; height: 50px; font-size: 13px; }
-  .rond-large.lecture { width: 64px; height: 64px; }
+  .centre-large { gap: 5px; justify-content: center; width: calc(100% - 16px); }
+  .rond-large { width: 42px; height: 42px; font-size: 11px; flex: none; }
+  .rond-large.lecture { width: 54px; height: 54px; }
   .marquer-large { top: auto; transform: none; bottom: calc(var(--bas) + 24px); right: 50%; margin-right: -52px; }
 }
 
@@ -323,3 +323,4 @@ a { color: var(--bleu); text-decoration: none; }
 .accueil-compte .bouton-secondaire { background: none; font-weight: 700; font-size: 17px; }
 .accueil-compte .ou { display: flex; align-items: center; gap: 12px; margin: 6px 16px 14px; }
 .accueil-compte .ou::before, .accueil-compte .ou::after { content: ""; flex: 1; height: .5px; background: var(--separateur); }
+.accueil-compte .logo-hockeyeur { display: block; margin: 20px auto 10px; color: var(--bleu); }
