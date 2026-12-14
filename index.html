@@ -19,7 +19,6 @@
   <a class="marque" href="#haut"><img src="images/icone.png" alt="" width="32" height="32"><span>RefLexion</span></a>
   <div class="liens">
     <a href="#fonctions">Fonctions</a>
-    <a href="#technologie">Technologie</a>
     <a class="cta" href="#installer">Installer</a>
   </div>
 </nav>
@@ -118,19 +117,6 @@
     </div>
   </section>
 
-  <section class="technologie" id="technologie">
-    <p class="sur-titre">Technologie</p>
-    <h2>Construite avec ce qui se fait de plus récent.</h2>
-    <p class="intro">Deux applis natives écrites pour leur plateforme et une appli web installable, reliées par la même base de données.</p>
-
-    <div class="techs">
-      <div class="tech ios"><h3>iOS 26</h3><p>Swift 6 et SwiftUI, avec le nouveau style Liquid Glass d'Apple. Données locales avec SwiftData.</p><ul><li>Swift 6</li><li>SwiftUI</li><li>SwiftData</li><li>Liquid Glass</li></ul></div>
-      <div class="tech android"><h3>Android 15</h3><p>Kotlin et Jetpack Compose, lecteur vidéo Media3, la même logique métier testée que sur iPhone.</p><ul><li>Kotlin</li><li>Compose</li><li>Media3</li><li>SQLite</li></ul></div>
-      <div class="tech web"><h3>Web</h3><p>Application web progressive : elle s'installe sur l'écran d'accueil, s'ouvre en plein écran et marche hors ligne.</p><ul><li>PWA</li><li>Service worker</li><li>Preact</li><li>Hors ligne</li></ul></div>
-      <div class="tech nuage"><h3>Synchronisation</h3><p>Ton compte relie tes appareils. Chaque utilisateur ne peut lire que ses propres données, protégées côté serveur.</p><ul><li>Supabase</li><li>PostgreSQL</li><li>Sécurité par ligne</li></ul></div>
-    </div>
-  </section>
-
   <section class="installer" id="installer">
     <p class="sur-titre">Installer</p>
     <h2>Prête en moins d'une minute.</h2>
@@ -212,7 +198,7 @@
     if (estIphone || estAndroid) document.getElementById('note-ordi').hidden = true;
 
     // Apparition au défilement
-    var aAnimer = document.querySelectorAll('.carte, .tech, .etapes-qualif > div, .pas li, .chiffres > div');
+    var aAnimer = document.querySelectorAll('.carte, .etapes-qualif > div, .pas li, .chiffres > div');
     if ('IntersectionObserver' in window) {
       aAnimer.forEach(function (el) { el.classList.add('apparait'); });
       var obs = new IntersectionObserver(function (entrees) {
