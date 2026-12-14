@@ -319,6 +319,19 @@ export async function deconnecter() {
   });
 }
 
+/** Supprime définitivement le compte, sa sauvegarde en ligne et ses données dans ce navigateur. */
+export async function supprimerCompte() {
+  const u = compte.utilisateur;
+  if (!u || u.estLocal) return;
+  await executer(async () => {
+    await requete('POST', '/rest/v1/rpc/supprimer_mon_compte', { corps: '{}', jeton: await jeton() });
+    session = null;
+    ecrireSession(null);
+    await vider();
+    maj({ etat: 'deconnecte', utilisateur: null, derniereSynchronisation: null, conflit: null, information: 'Ton compte et ses données ont été supprimés.' });
+  });
+}
+
 /** Synchronise puis se déconnecte, comme « Se déconnecter » et « Changer de compte » sur l'iPhone. */
 export async function terminer() {
   await synchroniserMaintenant(false);
